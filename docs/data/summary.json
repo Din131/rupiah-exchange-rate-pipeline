@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-12T12:19:36+00:00",
+  "generated_at": "2026-12-15T16:49:12+00:00",
   "first_date": "2014-12-31",
-  "last_date": "2026-12-11",
-  "row_count": 18360,
+  "last_date": "2026-12-15",
+  "row_count": 18372,
   "source": "European Central Bank reference rates via Frankfurter API",
   "currencies": {
     "USD": {
-      "date": "2026-12-11",
-      "idr_per_unit": 18390.8965,
-      "change": 8.4921,
-      "change_pct": 0.046,
-      "volatility_30d_pct": 0.221
+      "date": "2026-12-15",
+      "idr_per_unit": 18415.9974,
+      "change": -1.5031,
+      "change_pct": -0.008,
+      "volatility_30d_pct": 0.22
     },
     "SGD": {
-      "date": "2026-12-11",
-      "idr_per_unit": 14189.2114,
-      "change": -28.1737,
-      "change_pct": -0.198,
-      "volatility_30d_pct": 0.195
+      "date": "2026-12-15",
+      "idr_per_unit": 14155.9049,
+      "change": -23.7772,
+      "change_pct": -0.168,
+      "volatility_30d_pct": 0.194
     },
     "EUR": {
-      "date": "2026-12-11",
-      "idr_per_unit": 19898.95,
-      "change": -55.15,
-      "change_pct": -0.276,
-      "volatility_30d_pct": 0.352
+      "date": "2026-12-15",
+      "idr_per_unit": 19765.89,
+      "change": -40.29,
+      "change_pct": -0.203,
+      "volatility_30d_pct": 0.349
     },
     "JPY": {
-      "date": "2026-12-11",
-      "idr_per_unit": 114.0864,
-      "change": 0.0499,
-      "change_pct": 0.044,
-      "volatility_30d_pct": 0.353
+      "date": "2026-12-15",
+      "idr_per_unit": 113.6493,
+      "change": -0.1335,
+      "change_pct": -0.117,
+      "volatility_30d_pct": 0.344
     },
     "CNY": {
-      "date": "2026-12-11",
-      "idr_per_unit": 2752.8845,
-      "change": -2.1792,
-      "change_pct": -0.079,
-      "volatility_30d_pct": 0.242
+      "date": "2026-12-15",
+      "idr_per_unit": 2749.2336,
+      "change": -2.9244,
+      "change_pct": -0.106,
+      "volatility_30d_pct": 0.232
     },
     "MYR": {
-      "date": "2026-12-11",
-      "idr_per_unit": 4407.1027,
-      "change": -25.5657,
-      "change_pct": -0.577,
-      "volatility_30d_pct": 0.33
+      "date": "2026-12-15",
+      "idr_per_unit": 4405.7351,
+      "change": -6.7184,
+      "change_pct": -0.152,
+      "volatility_30d_pct": 0.325
     }
   }
 }
